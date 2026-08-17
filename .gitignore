@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 构建产物
+build/
+dist/
+*.spec
+
+# 本地测试/临时文件
+_testdata/
+*.log
+
+# 系统文件
+Thumbs.db
+Desktop.ini
